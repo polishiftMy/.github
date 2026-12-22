@@ -14,4 +14,4 @@ On our WordPress and Node.js platform, a failed startup check can switch traffic
 - [Kubernetes platforms](https://www.polishift.com/platform-in-a-box?utm_source=github&utm_medium=referral&utm_campaign=company_profile&utm_content=platform) with infrastructure code and a handover to your engineers.
 - [Cloud cost reviews](https://www.polishift.com/cost-audit?utm_source=github&utm_medium=referral&utm_campaign=company_profile&utm_content=costs) to find out why a bill changed and assess the impact of potential savings.
 
-[Usługi PoliShift po polsku](https://www.polishift.com/pl?utm_source=github&utm_medium=referral&utm_campaign=company_profile&utm_content=pl)
+[Explore PoliShift services in Polish](https://www.polishift.com/pl?utm_source=github&utm_medium=referral&utm_campaign=company_profile&utm_content=pl)
