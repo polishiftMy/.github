@@ -8,6 +8,10 @@ On our WordPress and Node.js platform, a failed startup check can switch traffic
 
 [How we handle failed deployments](https://www.polishift.com/case-studies/release-platform?utm_source=github&utm_medium=referral&utm_campaign=company_profile&utm_content=release_platform)
 
+## Test a backup before you need it
+
+[Run a recovery drill](https://github.com/polishiftMy/.github/blob/main/resources/backup-restore-checklist.md) with a sample order, a timed checkout and a record of what you could recover. [Download the Markdown checklist](https://raw.githubusercontent.com/polishiftMy/.github/main/resources/backup-restore-checklist.md).
+
 ## Work with us
 
 - [Fractional DevOps](https://www.polishift.com/fractional-devops?utm_source=github&utm_medium=referral&utm_campaign=company_profile&utm_content=devops) for teams that need ongoing engineering support.
